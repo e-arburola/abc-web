@@ -108,6 +108,11 @@ const COPY = {
           desc: 'Cálculo y presentación de la declaración de ganancias de capital por la venta o traspaso de bienes inmuebles, con revisión de exenciones. Formularios 110 (personas físicas), 111 (personas jurídicas) y 112 (personas públicas), dentro de los primeros 15 días naturales del mes siguiente a la venta.',
         },
         {
+          icon: Building2,
+          title: 'Alquileres de inmuebles',
+          desc: 'Cálculo y presentación de la declaración mensual del impuesto sobre rentas de capital inmobiliario por alquiler o subarrendamiento de inmuebles. Formularios 116 (personas físicas), 117 (personas jurídicas) y 118 (personas públicas).',
+        },
+        {
           icon: ShieldAlert,
           title: 'Declaraciones de Retenciones en la Fuente',
           desc: 'Control, cálculo y presentación de declaraciones por retenciones en la fuente derivadas de operaciones sujetas a retención.',
@@ -329,6 +334,11 @@ const COPY = {
           icon: Landmark,
           title: 'Real Estate Sales Filing',
           desc: 'Calculation and filing of the capital gains return for the sale or transfer of real estate, including review of exemptions. Forms 110 (individuals), 111 (legal entities) and 112 (public entities), within the first 15 calendar days of the month after the sale.',
+        },
+        {
+          icon: Building2,
+          title: 'Rental Income Filing',
+          desc: 'Calculation and filing of the monthly real estate rental income tax for leasing or subleasing property. Forms 116 (individuals), 117 (legal entities) and 118 (public entities).',
         },
         {
           icon: ShieldAlert,
