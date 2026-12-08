@@ -3,6 +3,39 @@
 
 export const BLOG_POSTS = [
   {
+    id: '071226-buzon-hacendario-notificaciones',
+    date: { es: '7 de diciembre de 2026', en: 'December 7, 2026' },
+    readTime: { es: '4 min de lectura', en: '4 min read' },
+    title: {
+      es: 'Buzón hacendario: el medio de notificación de Hacienda a partir de 2027',
+      en: 'Hacienda Mailbox: The Notification Channel Starting in 2027',
+    },
+    summary: {
+      es: 'A partir del 1 de enero de 2027, Hacienda notificará por el buzón hacendario de TRIBU-CR. Revise sus mensajes y mantenga actualizado su correo en el RUT.',
+      en: 'Starting January 1, 2027, Hacienda will notify through the TRIBU-CR Hacienda mailbox. Check your messages and keep your email updated in the RUT.',
+    },
+    content: {
+      es: [
+        'A partir del 1 de enero de 2027, el buzón hacendario de TRIBU-CR es el medio de notificación de la Administración Tributaria, según la Ley 10982, Reformas legales para la implementación del proyecto de Hacienda Digital (Sistema TRIBU-CR).',
+        'El buzón se consulta en la Oficina Virtual (OVI) de TRIBU-CR. Hacienda envía alertas por mensaje de texto o correo electrónico para avisar que hay un mensaje nuevo, pero la comunicación está en el buzón. Según la guía de preguntas y respuestas de Hacienda, el buzón viene seleccionado por defecto y el contribuyente puede elegir el correo electrónico como medio de notificación, pero solo uno de los dos.',
+        'Plazo: una notificación se considera recibida el día hábil siguiente al depósito en el buzón o al envío al correo electrónico. Los plazos para responder empiezan a correr desde ese día, aunque el mensaje no se haya abierto.',
+        'Es obligación del contribuyente revisar periódicamente sus mensajes en el buzón, según la Ley 10982. No revisarlo no detiene los plazos y puede afectar su derecho de defensa, con posibles consecuencias administrativas, incluidas sanciones.',
+        'Datos de contacto: el correo electrónico debe mantenerse actualizado también en el Registro Único Tributario (RUT). Los cambios de teléfono o correo se hacen mediante los formularios del RUT, y todos los obligados tributarios deben presentar una declaración de actualización de datos al menos una vez al año.',
+        'Recomendación: ingrese a la OVI de TRIBU-CR, confirme que su buzón esté activo y que su correo esté correcto, y revise sus mensajes con regularidad.',
+        'Fuente oficial: Ministerio de Hacienda, Preguntas y respuestas TRIBU-CR y la OVI: https://www.hacienda.go.cr/docs/dPreguntasYRespuestasDeTRIBU-CR.pdf',
+      ],
+      en: [
+        'Starting January 1, 2027, the Hacienda mailbox of TRIBU-CR becomes the notification channel of the Tax Administration, under Law 10982, Legal Reforms for the Implementation of the Digital Hacienda Project (TRIBU-CR System).',
+        'The mailbox is accessed through the Virtual Office (OVI) of TRIBU-CR. Hacienda sends alerts by text message or email to report a new message, but the communication itself is in the mailbox. According to Hacienda’s official questions and answers guide, the mailbox is selected by default, and the taxpayer may choose email as the notification channel, but only one of the two.',
+        'Deadline: a notification is considered received the business day after it is deposited in the mailbox or sent to the email address. Deadlines to respond start running from that day, even if the message was not opened.',
+        'Taxpayers must check their messages in the mailbox periodically, under Law 10982. Not checking does not stop deadlines and may affect the right of defense, with possible administrative consequences, including penalties.',
+        'Contact details: the email address must also be kept up to date in the Registro Único Tributario (RUT). Changes to phone or email are made through the RUT forms, and all tax obligated parties must file a data update declaration at least once a year.',
+        'Recommendation: log in to the TRIBU-CR OVI, confirm that your mailbox is active and that your email is correct, and check your messages regularly.',
+        'Official source: Ministry of Finance, Preguntas y respuestas TRIBU-CR y la OVI: https://www.hacienda.go.cr/docs/dPreguntasYRespuestasDeTRIBU-CR.pdf',
+      ],
+    },
+  },
+  {
     id: '301126-ganancias-capital-venta-inmuebles',
     date: { es: '30 de noviembre de 2026', en: 'November 30, 2026' },
     readTime: { es: '4 min de lectura', en: '4 min read' },
