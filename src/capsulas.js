@@ -3,6 +3,76 @@
 
 export const BLOG_POSTS = [
   {
+    id: '071226-buzon-hacendario-notificaciones',
+    date: { es: '7 de diciembre de 2026', en: 'December 7, 2026' },
+    readTime: { es: '4 min de lectura', en: '4 min read' },
+    title: {
+      es: 'Buzón hacendario: el medio de notificación de Hacienda a partir de 2027',
+      en: 'Hacienda Mailbox: The Notification Channel Starting in 2027',
+    },
+    summary: {
+      es: 'A partir del 1 de enero de 2027, Hacienda notificará por el buzón hacendario de TRIBU-CR. Revise sus mensajes y mantenga actualizado su correo en el RUT.',
+      en: 'Starting January 1, 2027, Hacienda will notify through the TRIBU-CR Hacienda mailbox. Check your messages and keep your email updated in the RUT.',
+    },
+    content: {
+      es: [
+        'A partir del 1 de enero de 2027, el buzón hacendario de TRIBU-CR es el medio de notificación de la Administración Tributaria, según la Ley 10982, Reformas legales para la implementación del proyecto de Hacienda Digital (Sistema TRIBU-CR).',
+        'El buzón se consulta en la Oficina Virtual (OVI) de TRIBU-CR. Hacienda envía alertas por mensaje de texto o correo electrónico para avisar que hay un mensaje nuevo, pero la comunicación está en el buzón. Según la guía de preguntas y respuestas de Hacienda, el buzón viene seleccionado por defecto y el contribuyente puede elegir el correo electrónico como medio de notificación, pero solo uno de los dos.',
+        'Plazo: una notificación se considera recibida el día hábil siguiente al depósito en el buzón o al envío al correo electrónico. Los plazos para responder empiezan a correr desde ese día, aunque el mensaje no se haya abierto.',
+        'Es obligación del contribuyente revisar periódicamente sus mensajes en el buzón, según la Ley 10982. No revisarlo no detiene los plazos y puede afectar su derecho de defensa, con posibles consecuencias administrativas, incluidas sanciones.',
+        'Datos de contacto: el correo electrónico debe mantenerse actualizado también en el Registro Único Tributario (RUT). Los cambios de teléfono o correo se hacen mediante los formularios del RUT, y todos los obligados tributarios deben presentar una declaración de actualización de datos al menos una vez al año.',
+        'Recomendación: ingrese a la OVI de TRIBU-CR, confirme que su buzón esté activo y que su correo esté correcto, y revise sus mensajes con regularidad.',
+        'Fuente oficial: Ministerio de Hacienda, Preguntas y respuestas TRIBU-CR y la OVI: https://www.hacienda.go.cr/docs/dPreguntasYRespuestasDeTRIBU-CR.pdf',
+      ],
+      en: [
+        'Starting January 1, 2027, the Hacienda mailbox of TRIBU-CR becomes the notification channel of the Tax Administration, under Law 10982, Legal Reforms for the Implementation of the Digital Hacienda Project (TRIBU-CR System).',
+        'The mailbox is accessed through the Virtual Office (OVI) of TRIBU-CR. Hacienda sends alerts by text message or email to report a new message, but the communication itself is in the mailbox. According to Hacienda’s official questions and answers guide, the mailbox is selected by default, and the taxpayer may choose email as the notification channel, but only one of the two.',
+        'Deadline: a notification is considered received the business day after it is deposited in the mailbox or sent to the email address. Deadlines to respond start running from that day, even if the message was not opened.',
+        'Taxpayers must check their messages in the mailbox periodically, under Law 10982. Not checking does not stop deadlines and may affect the right of defense, with possible administrative consequences, including penalties.',
+        'Contact details: the email address must also be kept up to date in the Registro Único Tributario (RUT). Changes to phone or email are made through the RUT forms, and all tax obligated parties must file a data update declaration at least once a year.',
+        'Recommendation: log in to the TRIBU-CR OVI, confirm that your mailbox is active and that your email is correct, and check your messages regularly.',
+        'Official source: Ministry of Finance, Preguntas y respuestas TRIBU-CR y la OVI: https://www.hacienda.go.cr/docs/dPreguntasYRespuestasDeTRIBU-CR.pdf',
+      ],
+    },
+  },
+  {
+    id: '301126-ganancias-capital-venta-inmuebles',
+    date: { es: '30 de noviembre de 2026', en: 'November 30, 2026' },
+    readTime: { es: '4 min de lectura', en: '4 min read' },
+    title: {
+      es: 'Ganancias de capital en la venta de inmuebles: qué debe considerar',
+      en: 'Capital Gains on Real Estate Sales: What to Consider',
+    },
+    summary: {
+      es: 'La venta de un inmueble puede generar un impuesto del 15% sobre la ganancia. Conozca la base de cálculo, las exenciones y los plazos.',
+      en: 'Selling real estate may trigger a 15% tax on the gain. Learn the calculation basis, exemptions, and deadlines.',
+    },
+    content: {
+      es: [
+        'Quien vende un inmueble en Costa Rica, sea persona física o jurídica, residente o no, puede estar sujeto al impuesto sobre ganancias de capital de la Ley del Impuesto sobre la Renta N.º 7092, reformada por la Ley 9635, vigente desde el 1 de julio de 2019.',
+        'La tarifa general es 15%. La ganancia es la diferencia entre el valor de transmisión y el valor de adquisición. El valor de adquisición incluye el precio pagado, las inversiones y mejoras, y los gastos y tributos de la compra, sin intereses de financiamiento, y se actualiza con el índice de precios al consumidor del INEC. En inmuebles, el valor de transmisión no puede ser menor que el valor de referencia de Bienes Inmuebles, salvo prueba en contrario.',
+        'Si el inmueble fue adquirido antes de la vigencia de la ley y se vende por primera vez, puede optar por pagar 2,25% sobre el precio de venta.',
+        'Están exentas la venta de la vivienda habitual, incluso si está a nombre de una persona jurídica de los mismos dueños, y las herencias, legados y donaciones, para quien dona y quien recibe. La exención cubre la herencia o donación recibida; una venta posterior del inmueble no queda cubierta por ella.',
+        'Si el vendedor no es domiciliado, el comprador debe retener el 2,5% de la contraprestación total acordada, como pago a cuenta del impuesto (artículo 28 ter de la Ley 7092).',
+        'El impuesto se liquida y paga dentro de los primeros quince días naturales del mes siguiente a la venta, a través de TRIBU-CR. El formulario depende del tipo de contribuyente: 110 para personas físicas, 111 para personas jurídicas y 112 para personas públicas.',
+        'Multas por deberes formales: según la guía oficial de Hacienda Infracciones y Sanciones Administrativas más relevantes 2026, presentar una declaración autoliquidativa fuera de plazo se sanciona con multa de medio salario base (artículo 79: ¢231.100). El atraso en el pago del tributo genera una multa de 1% por cada mes o fracción, sin superar 20% de esa suma (artículos 80 y 80 bis). Salario base vigente en 2026: ¢462.200.',
+        'Antes de vender o comprar, revise con su contador la fecha y el costo de compra, las mejoras realizadas y el valor de referencia del inmueble.',
+        'Fuentes oficiales: Ministerio de Hacienda, Tarifas de rentas de capital: https://www.hacienda.go.cr/docs/TarifasRentasCapital.pdf | Ministerio de Hacienda, Infracciones y Sanciones Administrativas más relevantes 2026: https://www.hacienda.go.cr/docs/InfraccionesYSancionesAdministrativasMasRelevantes.pdf',
+      ],
+      en: [
+        'Anyone who sells real estate in Costa Rica, whether an individual or a legal entity, resident or not, may be subject to the capital gains tax of the Income Tax Law No. 7092, as amended by Law 9635, in force since July 1, 2019.',
+        'The general rate is 15%. The gain is the difference between the transfer value and the acquisition value. The acquisition value includes the price paid, investments and improvements, and expenses and taxes of the purchase, excluding financing interest, and is adjusted by the consumer price index of the INEC. For real estate, the transfer value cannot be lower than the reference value of Bienes Inmuebles, unless proven otherwise.',
+        'If the property was acquired before the law took effect and is sold for the first time, the seller may choose to pay 2.25% of the sale price.',
+        'The sale of the main residence is exempt, even if it is held by a legal entity owned by the same persons, as are inheritances, legacies, and donations, for both the giver and the recipient. The exemption covers the inheritance or donation received; a later sale of the property is not covered by it.',
+        'If the seller is not domiciled in Costa Rica, the buyer must withhold 2.5% of the total agreed consideration, as a payment on account of the tax (Article 28 ter of Law 7092).',
+        'The tax must be settled and paid within the first fifteen calendar days of the month following the sale, through TRIBU-CR. The form depends on the taxpayer type: 110 for individuals, 111 for legal entities, and 112 for public entities.',
+        'Penalties for formal duties: according to the official Hacienda guide Infracciones y Sanciones Administrativas más relevantes 2026, filing a self-assessment return late is penalized with a fine of half a base salary (Article 79: ¢231,100). Late payment of the tax carries a fine of 1% per month or fraction, not exceeding 20% of that amount (Articles 80 and 80 bis). Base salary in effect for 2026: ¢462,200.',
+        'Before buying or selling, review with your accountant the acquisition date and cost, improvements made, and the reference value of the property.',
+        'Official sources: Ministry of Finance, Tarifas de rentas de capital: https://www.hacienda.go.cr/docs/TarifasRentasCapital.pdf | Ministry of Finance, Infracciones y Sanciones Administrativas más relevantes 2026: https://www.hacienda.go.cr/docs/InfraccionesYSancionesAdministrativasMasRelevantes.pdf',
+      ],
+    },
+  },
+  {
     id: '211126-declaraciones-iva-datos-contador',
     date: { es: '21 de noviembre de 2026', en: 'November 21, 2026' },
     readTime: { es: '3 min de lectura', en: '3 min read' },
