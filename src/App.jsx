@@ -105,7 +105,7 @@ const COPY = {
         {
           icon: Landmark,
           title: 'Venta de Bienes Inmuebles',
-          desc: 'Cálculo y presentación del formulario correspondiente a la venta o traspaso de bienes inmuebles y determinación del impuesto aplicable según corresponda.',
+          desc: 'Cálculo y presentación de la declaración de ganancias de capital por la venta o traspaso de bienes inmuebles, con revisión de exenciones. Formularios 110 (personas físicas), 111 (personas jurídicas) y 112 (personas públicas), dentro de los primeros 15 días naturales del mes siguiente a la venta.',
         },
         {
           icon: ShieldAlert,
@@ -328,7 +328,7 @@ const COPY = {
         {
           icon: Landmark,
           title: 'Real Estate Sales Filing',
-          desc: 'Calculation and filing of the corresponding real estate transfer/sale form and applicable tax determination.',
+          desc: 'Calculation and filing of the capital gains return for the sale or transfer of real estate, including review of exemptions. Forms 110 (individuals), 111 (legal entities) and 112 (public entities), within the first 15 calendar days of the month after the sale.',
         },
         {
           icon: ShieldAlert,
