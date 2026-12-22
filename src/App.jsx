@@ -241,7 +241,7 @@ const COPY = {
         },
         {
           heading: '8. Conservación',
-          text: 'No tenemos un plazo fijo de conservación: guardamos sus datos mientras sean necesarios para atender su consulta o enviarle la información solicitada. Web3Forms indica que conserva los envíos hasta tres años.',
+          text: 'No tenemos un plazo fijo de conservación: guardamos sus datos mientras sean necesarios para atender su consulta o enviarle la información solicitada.',
         },
         {
           heading: '9. Sus derechos',
@@ -469,7 +469,7 @@ const COPY = {
         },
         {
           heading: '8. Retention',
-          text: 'There is no fixed retention period: we keep your data as long as needed to answer your inquiry or send the information you requested. Web3Forms states that it keeps submissions for up to three years.',
+          text: 'There is no fixed retention period: we keep your data as long as needed to answer your inquiry or send the information you requested.',
         },
         {
           heading: '9. Your rights',
