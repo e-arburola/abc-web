@@ -3,49 +3,57 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Contador en Costa Rica | Accounting Bytes &amp; Consulting (ABC)</title>
-<meta name="description" content="Contabilidad bajo normativa NIIF, declaraciones ante Hacienda y cumplimiento de sociedades en Costa Rica. Eduardo Bermúdez Arburola, Contador Privado Incorporado.">
+<title>Accounting Bytes &amp; Consulting | CPI en Costa Rica</title>
+<meta name="description" content="Contabilidad NIIF, IVA, renta, Formulario D-270, retenciones y RTBF para pymes y personas en Costa Rica. Eduardo Bermúdez, Contador Privado Incorporado.">
 <meta name="robots" content="noindex, nofollow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Accounting Bytes &amp; Consulting">
+<meta property="og:title" content="Accounting Bytes &amp; Consulting | CPI en Costa Rica">
+<meta property="og:description" content="Contabilidad NIIF, IVA, renta, Formulario D-270, retenciones y RTBF para pymes y personas en Costa Rica. Eduardo Bermúdez, Contador Privado Incorporado.">
+<meta property="og:url" content="https://abc.cr/">
+<meta property="og:locale" content="es_CR">
+<meta name="twitter:card" content="summary">
 <meta name="theme-color" content="#0d2a21">
+<link rel="icon" href="/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&amp;display=swap" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&amp;display=swap"></noscript>
-<link rel="icon" href="data:,">
-<link rel="stylesheet" href="css/estilos.css">
-<script type="importmap">
-{ "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js" } }
-</script>
-<link rel="modulepreload" href="js/escena.js">
+<link rel="stylesheet" href="/demo/css/estilos.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"AccountingService","name":"Accounting Bytes & Consulting","alternateName":"ABC","url":"https://abc.cr/","email":"contacto@abc.cr","telephone":"+506-8414-1438","description":"Servicios de contabilidad, asesoría fiscal y cumplimiento tributario para pymes y personas en Costa Rica.","openingHours":["Mo-Fr 09:00-16:30"],"sameAs":["https://www.youtube.com/@AccountingBytesConsulting","https://www.facebook.com/profile.php?id=61596640092574","https://www.instagram.com/accountingbytesconsulting/"],"areaServed":[{"@type":"City","name":"San José"},{"@type":"Country","name":"Costa Rica"}],"founder":{"@type":"Person","name":"Eduardo Bermúdez Arburola","jobTitle":"Contador Privado Incorporado"}}</script>
+<script type="importmap">{ "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js" } }</script>
+<link rel="modulepreload" href="/demo/js/escena.js">
 <link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js">
 <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
 <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
 <script defer src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js"></script>
-<script type="module" src="js/movimiento.js"></script>
+<script type="module" src="/demo/js/movimiento.js"></script>
+<script defer src="/demo/js/menu.js"></script>
 </head>
 <body>
-<a class="saltar" href="#contenido">Saltar al contenido</a>
 <canvas id="escena" aria-hidden="true"></canvas>
-
+<a class="saltar" href="#contenido">Saltar al contenido</a>
 <header class="cabecera">
   <div class="cabecera-fila marco">
-    <a class="logo" href="#inicio"><img src="https://abc.cr/logo.svg" width="1740" height="620" alt="Accounting Bytes &amp; Consulting, ir al inicio"></a>
+    <a class="logo" href="#inicio"><img src="/logo.svg" width="1740" height="620" alt="Accounting Bytes &amp; Consulting, ir al inicio"></a>
     <nav class="nav-ancha" aria-label="Principal">
       <a href="#servicios">Servicios</a>
       <a href="#orientador">Orientador</a>
       <a href="#perfil">Perfil</a>
       <a href="#capsulas">Cápsulas</a>
-      <a href="#contacto">Contacto</a>
+      <a href="#formulario">Contacto</a>
     </nav>
+    <a class="idioma" href="/demo/en/" hreflang="en" lang="en" aria-label="English">EN</a>
     <a class="boton boton-cabecera" href="https://wa.me/50684141438?text=Hola%2C%20le%20escribo%20desde%20la%20p%C3%A1gina%20de%20ABC.%20Quisiera%20consultar%20sobre%20un%20servicio%20contable.">Escribir por WhatsApp</a>
     <details class="menu">
       <summary>Menú</summary>
       <nav aria-label="Menú">
-        <a href="#servicios">Servicios</a>
-        <a href="#orientador">Orientador</a>
-        <a href="#perfil">Perfil</a>
-        <a href="#capsulas">Cápsulas</a>
-        <a href="#contacto">Contacto</a>
+      <a href="#servicios">Servicios</a>
+      <a href="#orientador">Orientador</a>
+      <a href="#perfil">Perfil</a>
+      <a href="#capsulas">Cápsulas</a>
+      <a href="#formulario">Contacto</a>
         <a class="boton" href="https://wa.me/50684141438?text=Hola%2C%20le%20escribo%20desde%20la%20p%C3%A1gina%20de%20ABC.%20Quisiera%20consultar%20sobre%20un%20servicio%20contable.">Escribir por WhatsApp</a>
       </nav>
     </details>
@@ -81,7 +89,6 @@
   <section id="servicios" class="papel" aria-labelledby="t-servicios">
     <div class="marco">
       <h2 id="t-servicios" data-entra>Servicios contables <br>y tributarios</h2>
-
       <div class="grupo rejilla">
         <h3 data-entra>Contabilidad y cumplimiento societario</h3>
         <ul class="lista-servicios">
@@ -90,7 +97,6 @@
           <li data-entra><h4>Declaración de RTBF</h4><p>Acompañamiento ante el Registro de Transparencia y Beneficiarios Finales.</p></li>
         </ul>
       </div>
-
       <div class="grupo rejilla">
         <h3 data-entra>Declaraciones tributarias y comprobantes</h3>
         <ul class="lista-servicios">
@@ -132,6 +138,7 @@
         </div>
       </div>
     </div>
+    <script type="application/json" id="datos-orientador">{"nota":"Esto es una orientación general. Confirme su caso con el contador antes de presentar una declaración.","whatsapp":"Consultar mi caso por WhatsApp","formulario":"Escribir por formulario","mensaje":"Hola, {caso}. En la página vi que suele corresponder: {servicios}. ¿Me ayuda a confirmar qué aplica en mi caso?","casos":{"pyme":{"caso":"tengo una pyme","titulo":"Si tiene una pyme, suele corresponder:","servicios":[{"nombre":"Contabilidad bajo normativa NIIF","valor":"Contabilidad bajo normativa NIIF","motivo":"Ordena el registro contable y prepara los estados financieros de la empresa."},{"nombre":"IVA y Renta","valor":"IVA y Renta","motivo":"Una empresa con actividad suele tener que presentar estas declaraciones."},{"nombre":"Retenciones en la fuente","valor":"Retenciones en la fuente","motivo":"Puede corresponder si la empresa paga salarios u otros rubros sujetos a retención."},{"nombre":"Declaración de RTBF","valor":"Declaración de RTBF","motivo":"Suele corresponder cuando la pyme opera por medio de una sociedad."}]},"independiente":{"caso":"trabajo por cuenta propia","titulo":"Si trabaja por cuenta propia, suele corresponder:","servicios":[{"nombre":"IVA y Renta","valor":"IVA y Renta","motivo":"Quien ofrece servicios o vende por cuenta propia suele tener que presentar estas declaraciones."},{"nombre":"Contabilidad bajo normativa NIIF","valor":"Contabilidad bajo normativa NIIF","motivo":"También cubre a personas físicas con actividad lucrativa que necesitan ordenar sus registros."},{"nombre":"Formulario D-270","valor":"Formulario D-270","motivo":"Puede corresponder si tuvo operaciones sin comprobante electrónico."}]},"inactiva":{"caso":"tengo una sociedad inactiva","titulo":"Si tiene una sociedad inactiva, suele corresponder:","servicios":[{"nombre":"Sociedades inactivas","valor":"Sociedades inactivas","motivo":"Aunque no tenga actividad, la sociedad suele tener que presentar una declaración informativa."},{"nombre":"Declaración de RTBF","valor":"Declaración de RTBF","motivo":"Una sociedad inactiva también suele tener que informar quiénes son sus beneficiarios finales."}]},"alquilo":{"caso":"doy un inmueble en alquiler","titulo":"Si da un inmueble en alquiler, suele corresponder:","servicios":[{"nombre":"Alquileres de inmuebles","valor":"Alquileres de inmuebles","motivo":"Los ingresos por alquiler suelen declararse como rentas de capital inmobiliario."},{"nombre":"IVA y Renta","valor":"IVA y Renta","motivo":"Según el tipo de alquiler y su régimen, también pueden corresponder estas declaraciones."}]},"vendi":{"caso":"vendí o voy a vender un inmueble","titulo":"Si vendió o va a vender un inmueble, suele corresponder:","servicios":[{"nombre":"Venta de bienes inmuebles","valor":"Venta de bienes inmuebles","motivo":"La venta suele requerir el cálculo de la ganancia de capital y la revisión de posibles exenciones."}]},"exterior":{"caso":"tengo operaciones con el exterior","titulo":"Si tiene operaciones con el exterior, suele corresponder:","servicios":[{"nombre":"Servicios transfronterizos","valor":"Servicios transfronterizos","motivo":"Permite identificar qué operaciones con el exterior se deben liquidar y declarar."},{"nombre":"Retenciones en la fuente","valor":"Retenciones en la fuente","motivo":"Puede corresponder cuando se paga a personas o empresas fuera del país."},{"nombre":"IVA y Renta","valor":"IVA y Renta","motivo":"Estas operaciones pueden influir en sus declaraciones habituales."}]}}}</script>
   </section>
 
   <section id="compromiso" class="escena-abierta" data-etapa="2" aria-labelledby="t-compromiso">
@@ -150,7 +157,7 @@
 
   <section id="perfil" class="papel" aria-labelledby="t-perfil">
     <div class="marco rejilla">
-      <figure data-entra><img src="https://abc.cr/perfil.jpg" width="512" height="512" loading="lazy" alt="Eduardo Bermúdez Arburola, de traje azul y anteojos, en una oficina con biblioteca de madera"></figure>
+      <figure data-entra><img src="/perfil.jpg" width="512" height="512" loading="lazy" alt="Eduardo Bermúdez Arburola, de traje azul y anteojos, en una oficina con biblioteca de madera"></figure>
       <div class="perfil-texto">
         <h2 id="t-perfil" data-entra>Eduardo Bermúdez Arburola</h2>
         <p class="entrada" data-entra>Contador Privado Incorporado (CPI). Atiende la contabilidad, los impuestos y el cumplimiento de sociedades en Costa Rica.</p>
@@ -167,22 +174,73 @@
   <section id="capsulas" aria-labelledby="t-capsulas">
     <div class="marco">
       <h2 id="t-capsulas" data-entra>Cápsulas tributarias</h2>
-      <a class="principal rejilla" href="https://abc.cr/capsulas/" data-entra>
+      <a class="principal rejilla" href="/demo/capsulas/071226-buzon-hacendario-notificaciones/" data-entra>
         <h3>Buzón hacendario</h3>
         <div>
-          <p>El medio de notificación de Hacienda a partir de 2027.</p>
+          <p>El medio de notificación de Hacienda a partir de 2027</p>
           <time datetime="2026-12-07">7 de diciembre de 2026</time>
         </div>
       </a>
       <div class="rejilla resto">
-        <p data-entra><a class="enlace" href="https://abc.cr/capsulas/">Ver todas las cápsulas</a></p>
+        <p data-entra><a class="enlace" href="/demo/capsulas/">Ver todas las cápsulas</a></p>
         <ul>
-          <li data-entra><a href="https://abc.cr/capsulas/"><time datetime="2026-11-30">30 nov 2026</time><span>Ganancias de capital en la venta de inmuebles: qué debe considerar</span></a></li>
-          <li data-entra><a href="https://abc.cr/capsulas/"><time datetime="2026-11-21">21 nov 2026</time><span>Declaraciones de IVA: datos del contador que las elabora</span></a></li>
-          <li data-entra><a href="https://abc.cr/capsulas/"><time datetime="2026-11-18">18 nov 2026</time><span>Nuevos códigos de referencia en Factura Electrónica (versión 4.4)</span></a></li>
-          <li data-entra><a href="https://abc.cr/capsulas/"><time datetime="2026-11-04">4 nov 2026</time><span>Orden documental para Formulario <span class="junto">D-270</span>, retenciones y operaciones transfronterizas</span></a></li>
-          <li data-entra><a href="https://abc.cr/capsulas/"><time datetime="2026-10-20">20 oct 2026</time><span>Seguimiento de cumplimiento en Sociedades Inactivas y RTBF</span></a></li>
+          <li data-entra><a href="/demo/capsulas/301126-ganancias-capital-venta-inmuebles/"><time datetime="2026-11-30">30 nov 2026</time><span>Ganancias de capital en la venta de inmuebles: qué debe considerar</span></a></li>
+          <li data-entra><a href="/demo/capsulas/211126-declaraciones-iva-datos-contador/"><time datetime="2026-11-21">21 nov 2026</time><span>Declaraciones de IVA: datos del contador que las elabora</span></a></li>
+          <li data-entra><a href="/demo/capsulas/181126-modificacion-facturaelectronica/"><time datetime="2026-11-18">18 nov 2026</time><span>Nuevos códigos de referencia en Factura Electrónica (versión 4.4)</span></a></li>
+          <li data-entra><a href="/demo/capsulas/041126-control-d270-retenciones/"><time datetime="2026-11-04">4 nov 2026</time><span>Orden documental para Formulario <span class="junto">D-270</span>, retenciones y operaciones transfronterizas</span></a></li>
+          <li data-entra><a href="/demo/capsulas/201026-sociedades-inactivas-rtbf/"><time datetime="2026-10-20">20 oct 2026</time><span>Seguimiento de cumplimiento en Sociedades Inactivas y RTBF</span></a></li>
         </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="formulario" class="papel" aria-labelledby="t-formulario">
+    <div class="marco rejilla">
+      <div class="columna-envio">
+        <h2 id="t-formulario" data-entra>Escríbanos</h2>
+        <p class="entrada" data-entra>Cuéntenos su consulta sobre contabilidad, declaraciones o acompañamiento para su negocio.</p>
+        <form class="envio" id="form-contacto" action="https://api.web3forms.com/submit" method="POST" data-envio="contacto" data-ok="Mensaje enviado correctamente. Le responderemos a la brevedad." data-error="No se pudo enviar el mensaje. Intente de nuevo o escriba a contacto@abc.cr." data-enviando="Enviando…">
+          <input type="hidden" name="access_key" value="3da531ae-766d-451e-be30-8b39a322fe1f">
+          <input type="hidden" name="subject" value="Consulta desde abc.cr">
+          <input type="hidden" name="idioma" value="es">
+          <p><label for="c-nombre">Nombre completo</label><input id="c-nombre" name="name" type="text" required autocomplete="name"></p>
+          <p><label for="c-telefono">Teléfono o WhatsApp</label><input id="c-telefono" name="phone" type="tel" required autocomplete="tel"></p>
+          <p><label for="c-correo">Correo electrónico <small>(opcional)</small></label><input id="c-correo" name="email" type="email" autocomplete="email"></p>
+          <p><label for="c-servicio">Servicio de interés <small>(opcional)</small></label><select id="c-servicio" name="service">
+            <option value="">Elija un servicio</option>
+            <option value="Contabilidad bajo normativa NIIF">Contabilidad bajo normativa NIIF</option>
+            <option value="Sociedades inactivas">Sociedades inactivas</option>
+            <option value="Declaración de RTBF">Declaración de RTBF</option>
+            <option value="IVA y Renta">IVA y Renta</option>
+            <option value="Formulario D-270">Formulario D-270</option>
+            <option value="Venta de bienes inmuebles">Venta de bienes inmuebles</option>
+            <option value="Alquileres de inmuebles">Alquileres de inmuebles</option>
+            <option value="Retenciones en la fuente">Retenciones en la fuente</option>
+            <option value="Servicios transfronterizos">Servicios transfronterizos</option>
+            <option value="Otro tema">Otro tema</option>
+          </select></p>
+          <p class="ancho"><label for="c-mensaje">Mensaje <small>(opcional)</small></label><textarea id="c-mensaje" name="message" rows="5"></textarea></p>
+          <label class="trampa" aria-hidden="true">No marcar <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off"></label>
+          <label class="acepto ancho"><input type="checkbox" name="consent" value="Sí" required><span>Acepto que mis datos se traten para responder mi consulta, según el <a href="/demo/aviso-legal/" target="_blank" rel="noopener">Aviso Legal y Política de Privacidad</a>.</span></label>
+          <p class="ancho"><button class="boton" type="submit">Enviar mensaje</button></p>
+          <p class="aviso-envio ancho" role="status"></p>
+        </form>
+      </div>
+      <div class="columna-boletin">
+        <h3>Boletín informativo</h3>
+        <p>Reciba cápsulas y avisos tributarios en su correo. Su dirección se agrega a la lista de distribución tributario@abc.cr.</p>
+        <form class="envio" id="form-boletin" action="https://api.web3forms.com/submit" method="POST" data-envio="boletin" data-ok="Solicitud enviada. Su correo se incluirá en la lista de distribución." data-error="No se pudo enviar la solicitud. Revise el correo e intente de nuevo." data-enviando="Registrando…">
+          <input type="hidden" name="access_key" value="006a52e9-e9e5-44a3-b8a7-bbe573ef0967">
+          <input type="hidden" name="subject" value="Inclusión en lista de distribución (tributario@abc.cr) — abc.cr">
+          <input type="hidden" name="from_name" value="Suscriptor Newsletter abc.cr">
+          <input type="hidden" name="distribution_list" value="tributario@abc.cr">
+          <input type="hidden" name="idioma" value="es">
+          <p class="ancho"><label for="b-correo">Correo electrónico</label><input id="b-correo" name="email" type="email" required autocomplete="email"></p>
+          <label class="trampa" aria-hidden="true">No marcar <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off"></label>
+          <label class="acepto ancho"><input type="checkbox" name="consent" value="Sí" required><span>Acepto que mi correo se incluya en la lista y que mis datos se traten para ese fin, según el <a href="/demo/aviso-legal/" target="_blank" rel="noopener">Aviso Legal y Política de Privacidad</a>.</span></label>
+          <p class="ancho"><button class="boton" type="submit">Suscribirme</button></p>
+          <p class="aviso-envio ancho" role="status"></p>
+        </form>
       </div>
     </div>
   </section>
@@ -212,22 +270,12 @@
         <a href="https://www.facebook.com/profile.php?id=61596640092574">Facebook</a>
         <a href="https://www.instagram.com/accountingbytesconsulting/">Instagram</a>
       </nav>
+      <p><a class="enlace" href="/demo/aviso-legal/">Aviso legal y privacidad</a></p>
     </div>
   </div>
 </footer>
 
-<script>
-/* El menú funciona sin esto; solo lo cierra al elegir una sección, al salir de él o con Escape. */
-(function () {
-  var menu = document.querySelector('.menu');
-  menu.addEventListener('click', function (e) { if (e.target.closest('nav a')) menu.open = false; });
-  menu.addEventListener('focusout', function (e) { if (e.relatedTarget && !menu.contains(e.relatedTarget)) menu.open = false; });
-  document.addEventListener('click', function (e) { if (!menu.contains(e.target)) menu.open = false; });
-  menu.addEventListener('keydown', function (e) {
-    if (e.key === 'Escape' && menu.open) { menu.open = false; menu.querySelector('summary').focus(); }
-  });
-})();
-</script>
-<script type="module" async src="js/orientador.js"></script>
+<script type="module" async src="/demo/js/orientador.js"></script>
+<script type="module" async src="/demo/js/formulario.js"></script>
 </body>
 </html>

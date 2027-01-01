@@ -323,3 +323,69 @@ h1 { width: fit-content; font-size: var(--t-portada); line-height: .96; letter-s
   h1 { font-size: min(5.2vw, 4.5rem); }
   .inicio-texto { max-width: min(35vw, 33rem); }
 }
+
+/* Cambio de idioma */
+.idioma { display: inline-flex; align-items: center; justify-content: center; min-width: 44px; min-height: 44px; font-size: 1rem; font-weight: 500; text-decoration: none; }
+.idioma:hover { text-decoration: underline; text-decoration-color: var(--dorado); text-decoration-thickness: 2px; text-underline-offset: .4em; }
+@media (max-width: 1000px) { .idioma { margin-left: auto; } .boton-cabecera, .menu { margin-left: 0; } }
+@media (min-width: 1001px) and (max-width: 1180px) { .cabecera-fila { gap: 14px; } .nav-ancha { gap: 14px; } .boton-cabecera { padding-inline: 12px; } }
+
+/* Formularios */
+#formulario { padding-block: var(--aire); background: var(--papel); }
+.columna-envio { grid-column: 1 / span 7; }
+.columna-boletin { grid-column: 9 / -1; align-self: start; padding: clamp(24px, 2.6vw, 40px); background: var(--papel-2); }
+#formulario .entrada { margin-top: 16px; max-width: 34rem; }
+.columna-boletin h3 { font-size: var(--t-medio); line-height: 1.2; letter-spacing: -.025em; }
+.columna-boletin > p { margin-top: 12px; }
+.envio { display: grid; grid-template-columns: 1fr 1fr; gap: 24px var(--hueco); margin-top: 36px; }
+.columna-boletin .envio { margin-top: 24px; gap: 20px; }
+.envio .ancho { grid-column: 1 / -1; }
+.envio p > label { display: block; margin-bottom: 6px; font-weight: 500; }
+.envio small { font-size: 1rem; font-weight: 400; }
+.envio :is(input:not([type="checkbox"]), select, textarea) {
+  display: block; width: 100%; min-height: 52px; padding: 12px 14px;
+  background: #fff; color: var(--tinta); border: 1px solid #5d6f66; border-radius: 0; font: inherit;
+}
+.envio textarea { resize: vertical; }
+.envio :is(input, select, textarea) { scroll-margin-top: calc(var(--cabecera) + 48px); }
+.acepto { display: grid; grid-template-columns: 24px 1fr; gap: 12px; cursor: pointer; font-size: 1rem; }
+.acepto input { width: 24px; height: 24px; margin: 0; accent-color: var(--verde-medio); }
+.acepto a { text-underline-offset: .2em; }
+.trampa { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.envio button { border: 0; font-family: inherit; font-size: inherit; cursor: pointer; }
+.envio button[aria-disabled] { background: var(--papel-2); cursor: default; }
+.papel .boton:active { background: var(--dorado-claro); }
+.aviso-envio { font-weight: 500; color: var(--verde-medio); }
+.aviso-envio:empty { display: none; }
+.aviso-envio.con-error { color: #9b1c1c; }
+.resultado-acciones { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 24px; margin-top: auto; }
+#resultado .resultado-acciones .boton { margin-top: 0; }
+
+/* Páginas interiores: cápsulas y aviso legal */
+.interior main { padding-block: calc(var(--cabecera) + clamp(48px, 6vw, 96px)) var(--aire); }
+.interior h1 { width: auto; font-size: clamp(1.9rem, min(9vw, 1.5rem + 1.8vw), 3.25rem); line-height: 1.05; letter-spacing: -.04em; }
+.interior .pie { background: var(--papel-2); }
+.interior-cabeza { grid-column: 1 / span 4; }
+.interior-cabeza .entrada { margin-top: 20px; }
+.lista-capsulas { grid-column: 6 / -1; display: grid; gap: clamp(40px, 4vw, 60px); }
+.lista-capsulas a { text-decoration: none; }
+.lista-capsulas h2 { font-size: clamp(1.375rem, 1.2rem + .8vw, 2rem); line-height: 1.15; letter-spacing: -.03em; }
+.lista-capsulas a:hover h2 { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: .18em; }
+.lista-capsulas p { margin-top: 12px; max-width: 42rem; }
+.datos { font-size: 1rem; color: var(--verde-medio); }
+.lectura { grid-column: 3 / span 8; max-width: 46rem; margin-inline: auto; width: 100%; }
+.lectura p { margin-top: 1.2em; line-height: 1.65; overflow-wrap: anywhere; }
+.lectura h2 { margin-top: 2em; font-size: var(--t-medio); line-height: 1.25; letter-spacing: -.02em; }
+.lectura h2 + p { margin-top: .5em; }
+.lectura .nota { padding: 20px 24px; background: var(--papel-2); }
+.lectura .acciones { margin-top: 32px; }
+
+@media (max-width: 1000px) {
+  .columna-envio, .columna-boletin, .interior-cabeza, .lista-capsulas, .lectura { grid-column: 1 / -1; }
+  .columna-boletin { margin-top: 56px; }
+  .lista-capsulas { margin-top: 56px; }
+}
+@media (max-width: 680px) {
+  .envio { grid-template-columns: 1fr; }
+  .envio button { width: 100%; }
+}
