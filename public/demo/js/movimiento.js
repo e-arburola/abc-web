@@ -31,6 +31,7 @@ function medir() {
       bottom: caja.bottom + window.scrollY,
       etapa: Number(seccion.dataset.etapa),
       fijo: seccion.querySelector('.fijo'),
+      vacio: seccion.classList.contains('paso'),
     };
   });
 
@@ -49,7 +50,8 @@ function medir() {
     if (tramo.fijo) {
       // Un respiro al llegar y otro al final, para ver completas las dos figuras.
       const recorrido = tramo.bottom - tramo.fijo.offsetHeight - tramo.top;
-      agregar(tramo.top + recorrido * 0.06, anterior.etapa);
+      // El espacio sin texto no espera: el libro empieza a soltarse justo antes de llenar la pantalla.
+      agregar(tramo.top + (tramo.vacio ? -alto * 0.1 : recorrido * 0.06), anterior.etapa);
       agregar(tramo.top + recorrido * 0.86, tramo.etapa);
     } else {
       const salto = tramo.etapa - anterior.etapa;

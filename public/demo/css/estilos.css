@@ -136,7 +136,7 @@ h1 { width: fit-content; font-size: var(--t-portada); line-height: .96; letter-s
 #orden { height: 220vh; scroll-margin-top: 0; }
 .fijo { position: sticky; top: 0; height: 100vh; padding-top: var(--cabecera); }
 /* Espacio sin texto para ver cómo el libro se reparte en pilas */
-.paso { position: relative; height: 260vh; }
+.paso { position: relative; height: 235vh; }
 .franja { padding-block: clamp(32px, 4vw, 56px); }
 #orden h2 { grid-column: 1 / span 8; }
 #orden p { grid-column: 9 / -1; align-self: end; }
@@ -189,7 +189,7 @@ h1 { width: fit-content; font-size: var(--t-portada); line-height: .96; letter-s
 #resultado .boton { align-self: flex-start; margin-top: auto; }
 
 /* Compromiso */
-#compromiso { min-height: 140vh; padding-block: var(--aire); }
+#compromiso { min-height: 105vh; padding-block: var(--aire); }
 #compromiso::before { content: ""; position: absolute; inset: 0 50% 0 0; background: var(--fondo); }
 #compromiso, #inicio { position: relative; }
 #compromiso .marco { position: static; height: 100%; }
@@ -290,7 +290,7 @@ h1 { width: fit-content; font-size: var(--t-portada); line-height: .96; letter-s
   #form-orientador label span { max-width: none; }
   #form-orientador input { top: calc(50% - 11px); }
   .bloque { padding-bottom: 40px; }
-  #compromiso { min-height: 190vh; padding-top: 0; }
+  #compromiso { min-height: 130vh; padding-top: 0; }
   #compromiso::before { content: none; }
   .mitad { position: static; width: auto; max-width: none; margin-inline: calc(var(--margen) * -1); padding: 56px var(--margen); background: var(--fondo); }
   #perfil figure, .perfil-texto { grid-column: 1 / -1; }
@@ -335,7 +335,7 @@ h1 { width: fit-content; font-size: var(--t-portada); line-height: .96; letter-s
 }
 /* Tableta: texto arriba y las nueve pilas completas abajo */
 @media (min-width: 681px) and (max-width: 1000px) {
-  #compromiso { min-height: 170vh; padding-top: 0; }
+  #compromiso { min-height: 105vh; padding-top: 0; }
   #compromiso::before { content: none; }
   .mitad { position: static; width: auto; max-width: none; margin-inline: calc(var(--margen) * -1); padding: 72px var(--margen) 56px; background: var(--fondo); }
   #compromiso dl { grid-template-columns: repeat(3, 1fr); gap: var(--hueco); }
