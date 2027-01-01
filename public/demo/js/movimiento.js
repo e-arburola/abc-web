@@ -118,7 +118,9 @@ async function iniciarEscena() {
       new Promise((_, rechazar) => setTimeout(() => rechazar(new Error('La escena tardó demasiado')), 10000)),
     ]);
     if (miTurno !== turno) return;
-    const nueva = await crearEscena(canvas, { reducido, movil: mqMovil.matches });
+    const nueva = await crearEscena(canvas, {
+      reducido, movil: mqMovil.matches, color: raiz.dataset.color,
+    });
     if (miTurno !== turno) {
       nueva.destruir();
       return;
@@ -396,6 +398,7 @@ function iniciar() {
   );
 
   mqReducido.addEventListener('change', alCambiarPreferencia);
+  document.addEventListener('cambio-de-color', reiniciarEscena);
 }
 
 iniciar();

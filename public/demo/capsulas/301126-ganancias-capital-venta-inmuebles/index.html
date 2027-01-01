@@ -1,7 +1,8 @@
 <!DOCTYPE html>
-<html lang="es-CR">
+<html lang="es-CR" data-color="verde">
 <head>
 <meta charset="utf-8">
+<script src="/demo/js/comparar.js"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ganancias de capital en la venta de inmuebles: qué debe considerar</title>
 <meta name="description" content="La venta de un inmueble puede generar un impuesto del 15% sobre la ganancia. Conozca la base de cálculo, las exenciones y los plazos.">
@@ -23,6 +24,7 @@
 <link rel="stylesheet" href="/demo/css/estilos.css">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Ganancias de capital en la venta de inmuebles: qué debe considerar","description":"La venta de un inmueble puede generar un impuesto del 15% sobre la ganancia. Conozca la base de cálculo, las exenciones y los plazos.","datePublished":"2026-11-30","dateModified":"2026-11-30","inLanguage":"es-CR","url":"https://abc.cr/capsulas/301126-ganancias-capital-venta-inmuebles/","mainEntityOfPage":"https://abc.cr/capsulas/301126-ganancias-capital-venta-inmuebles/","author":{"@type":"Person","name":"Eduardo Bermúdez Arburola","jobTitle":"Contador Privado Incorporado"},"publisher":{"@type":"Organization","name":"Accounting Bytes & Consulting","url":"https://abc.cr/"}}</script>
 <script defer src="/demo/js/menu.js"></script>
+<script defer src="/demo/js/sorpresas.js"></script>
 </head>
 <body class="interior">
 <a class="saltar" href="#contenido">Saltar al contenido</a>
@@ -74,7 +76,10 @@
 
 <footer class="pie">
   <div class="marco">
-    <p class="pie-nombre">Accounting Bytes <br>&amp; Consulting</p>
+    <div class="pie-alto">
+      <p class="pie-nombre">Accounting <button class="bytes" type="button">Bytes</button> <br>&amp; Consulting</p>
+      <div class="pasarela" aria-hidden="true"></div>
+    </div>
     <div class="pie-fila">
       <p>Eduardo Bermúdez Arburola, Contador Privado Incorporado. Costa Rica.</p>
       <nav aria-label="Redes sociales">
@@ -86,5 +91,9 @@
     </div>
   </div>
 </footer>
+<div class="comparar" role="group" aria-label="Comparar colores">
+  <button type="button" data-elige="verde" style="--muestra:#0d2a21">Verde</button>
+  <button type="button" data-elige="azul" style="--muestra:#1a5f9e">Azul</button>
+</div>
 </body>
 </html>

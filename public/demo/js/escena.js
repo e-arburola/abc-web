@@ -2,7 +2,17 @@
 // Uso: const e = crearEscena(canvas, { reducido, movil }); e.irA(0..3)
 import * as THREE from 'three';
 
-const FONDO = '#0d2a21';
+// Colores que cambian con la propuesta. Los de luz están en lineal; `fondo` es el --fondo del CSS.
+const COLORES = {
+  verde: {
+    fondo: '#0d2a21', tinta: '#17463a', tinta2: '#2b5c4e', sello: '#1f6b54',
+    ambBajo: [0.016, 0.044, 0.030], ambAlto: [0.078, 0.128, 0.092], piso: [0.034, 0.072, 0.040],
+  },
+  azul: {
+    fondo: '#0b2747', tinta: '#16487a', tinta2: '#2f6ea6', sello: '#1f64a0',
+    ambBajo: [0.014, 0.038, 0.072], ambAlto: [0.070, 0.118, 0.180], piso: [0.026, 0.062, 0.110],
+  },
+};
 const ANCHO = 0.707; // hoja vertical: 0.707 x 1
 const PILAS = 9;
 
@@ -43,13 +53,13 @@ function azar(semilla) {
 }
 
 /* ---------- Atlas de facturas: 3 x 2 variantes, sin texto legible ---------- */
-function crearAtlas(lado) {
+function crearAtlas(lado, color) {
   const c = document.createElement('canvas');
   c.width = c.height = lado;
   const g = c.getContext('2d');
   const W = lado / 3, H = lado / 2;
   const r = azar(77);
-  const tinta = '#3d4f48', suave = '#9aa8a0', verde = '#17463a', oro = '#c08f22';
+  const tinta = '#3d4f48', suave = '#9aa8a0', verde = color.tinta, oro = '#c08f22';
 
   for (let v = 0; v < 6; v++) {
     g.save();
@@ -64,7 +74,7 @@ function crearAtlas(lado) {
 
     // Encabezado
     if (v === 1 || v === 4) {
-      barra(0, 0, 100, 21, v === 1 ? verde : '#2b5c4e');
+      barra(0, 0, 100, 21, v === 1 ? verde : color.tinta2);
       barra(10, 7, 26, 6, '#e8ece4');
       barra(66, 7, 24, 2.4, '#b9c8bf');
       barra(72, 12, 18, 2.4, '#b9c8bf');
@@ -104,7 +114,7 @@ function crearAtlas(lado) {
       g.translate(29, t + 8);
       g.rotate(-0.28);
       g.globalAlpha = 0.82;
-      g.strokeStyle = g.fillStyle = v === 3 ? oro : '#1f6b54';
+      g.strokeStyle = g.fillStyle = v === 3 ? oro : color.sello;
       g.lineWidth = 1.6;
       if (v === 5) {
         g.strokeRect(-16, -6.5, 32, 13);
@@ -129,10 +139,10 @@ function crearAtlas(lado) {
 const COMUN = /* glsl */`
   uniform vec3 uSol, uCam;
   uniform float uBrillo;
-  const vec3 FONDO = vec3(0.00402, 0.02315, 0.01521); // #0d2a21 en lineal
+  // FONDO, AMB_BAJO, AMB_ALTO y PISO llegan como #define según el color elegido
   const vec3 ORO = vec3(1.0, 0.60, 0.17);
 
-  // Color del aire en una dirección: verde del sitio, con sol bajo en el horizonte.
+  // Color del aire en una dirección: el del sitio, con sol bajo en el horizonte.
   vec3 cielo(vec3 d) {
     float s = max(dot(d, normalize(uSol)), 0.0);
     float alto = d.y > 0.0 ? d.y : -d.y * 0.6;
@@ -444,7 +454,7 @@ const FRAG = /* glsl */`
     float seda = pow(max(dot(R, V), 0.0), 14.0) * vLuz.y * (1.0 - vLuz.z);
 
     vec3 sol = vec3(1.0, 0.845, 0.62) * uFuerza;
-    vec3 amb = mix(vec3(0.016, 0.044, 0.030), vec3(0.078, 0.128, 0.092), N.y * 0.5 + 0.5);
+    vec3 amb = mix(AMB_BAJO, AMB_ALTO, N.y * 0.5 + 0.5);
     float ao = vLuz.x;
     vec3 c = tinta * (amb * ao + sol * directa * 1.38 * mix(ao, 1.0, 0.25));
     c += tinta * tinta * vec3(1.0, 0.70, 0.34) * uFuerza * detras * 0.72 * mix(ao, 1.0, 0.4);
@@ -502,7 +512,7 @@ const FRAG_PISO = /* glsl */`
     vec2 od = vW.xz - 0.5 * normalize(uLuz.xz) * -1.6;
     vec2 ol = max(abs(od) - vec2(8.2, 5.5), 0.0);
     luz *= 1.0 - (1.0 - smoothstep(0.0, 1.3, length(ol))) * (uMesa - uPiso) * 0.85;
-    vec3 c = FONDO * 0.45 + vec3(0.034, 0.072, 0.040) * luz;
+    vec3 c = FONDO * 0.45 + PISO * luz;
     c *= 1.0 - 0.6 * cerca;
     float lejos = smoothstep(3.0, mix(17.0, 13.0, uPiso), length((vW.xz - vec2(1.0, 0.0)) * vec2(0.85, 1.0)));
     c = mix(c, cielo(normalize(vW - uCam)), lejos);
@@ -593,20 +603,21 @@ function crearHojas(total, movil) {
 }
 
 /* ---------- Escena ---------- */
-export function crearEscena(canvas, { reducido = false, movil = false } = {}) {
+export function crearEscena(canvas, { reducido = false, movil = false, color = 'verde' } = {}) {
+  const tono = COLORES[color] ?? COLORES.verde;
   const contexto = canvas.getContext('webgl2', {
     alpha: false, antialias: true, depth: true, stencil: false, powerPreference: 'high-performance',
   });
   if (!contexto) throw new Error('WebGL2 no está disponible');
 
   const renderer = new THREE.WebGLRenderer({ canvas, context: contexto, antialias: true });
-  renderer.setClearColor(FONDO, 1);
+  renderer.setClearColor(tono.fondo, 1);
   renderer.autoClear = true;
 
   const escena = new THREE.Scene();
   const camara = new THREE.PerspectiveCamera(40, 1, 0.5, 260);
 
-  const atlas = new THREE.CanvasTexture(crearAtlas(movil ? 1024 : 2048));
+  const atlas = new THREE.CanvasTexture(crearAtlas(movil ? 1024 : 2048, tono));
   atlas.colorSpace = THREE.SRGBColorSpace;
   atlas.generateMipmaps = true;
   atlas.minFilter = THREE.LinearMipmapLinearFilter;
@@ -626,7 +637,12 @@ export function crearEscena(canvas, { reducido = false, movil = false } = {}) {
     uNiebla: { value: 0.02 }, uAtlas: { value: atlas }, uInversa: { value: new THREE.Matrix4() },
   };
 
-  const material = (v, f, extra) => new THREE.ShaderMaterial({ vertexShader: v, fragmentShader: f, uniforms: U, ...extra });
+  const glsl = (c) => `vec3(${c.map((n) => n.toFixed(5)).join(', ')})`;
+  const defines = {
+    FONDO: glsl(new THREE.Color(tono.fondo).toArray()), // three lo entrega en lineal
+    AMB_BAJO: glsl(tono.ambBajo), AMB_ALTO: glsl(tono.ambAlto), PISO: glsl(tono.piso),
+  };
+  const material = (v, f, extra) => new THREE.ShaderMaterial({ vertexShader: v, fragmentShader: f, uniforms: U, defines: { ...defines }, ...extra });
   const matHojas = material(VERT, FRAG, { side: THREE.DoubleSide });
   const matCielo = material(VERT_CIELO, FRAG_CIELO, { depthTest: false, depthWrite: false });
   const matPiso = material(VERT_PISO, FRAG_PISO, { transparent: true, depthWrite: false, depthTest: false });

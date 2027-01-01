@@ -1,7 +1,8 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-color="verde">
 <head>
 <meta charset="utf-8">
+<script src="/demo/js/comparar.js"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Hacienda Mailbox: The Notification Channel Starting in 2027</title>
 <meta name="description" content="Starting January 1, 2027, Hacienda will notify through the TRIBU-CR Hacienda mailbox. Check your messages and keep your email updated in the RUT.">
@@ -23,6 +24,7 @@
 <link rel="stylesheet" href="/demo/css/estilos.css">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Hacienda Mailbox: The Notification Channel Starting in 2027","description":"Starting January 1, 2027, Hacienda will notify through the TRIBU-CR Hacienda mailbox. Check your messages and keep your email updated in the RUT.","datePublished":"2026-12-07","dateModified":"2026-12-07","inLanguage":"en","url":"https://abc.cr/en/capsulas/071226-buzon-hacendario-notificaciones/","mainEntityOfPage":"https://abc.cr/en/capsulas/071226-buzon-hacendario-notificaciones/","author":{"@type":"Person","name":"Eduardo Bermúdez Arburola","jobTitle":"Contador Privado Incorporado"},"publisher":{"@type":"Organization","name":"Accounting Bytes & Consulting","url":"https://abc.cr/"}}</script>
 <script defer src="/demo/js/menu.js"></script>
+<script defer src="/demo/js/sorpresas.js"></script>
 </head>
 <body class="interior">
 <a class="saltar" href="#contenido">Skip to content</a>
@@ -72,7 +74,10 @@
 
 <footer class="pie">
   <div class="marco">
-    <p class="pie-nombre">Accounting Bytes <br>&amp; Consulting</p>
+    <div class="pie-alto">
+      <p class="pie-nombre">Accounting <button class="bytes" type="button">Bytes</button> <br>&amp; Consulting</p>
+      <div class="pasarela" aria-hidden="true"></div>
+    </div>
     <div class="pie-fila">
       <p>Eduardo Bermúdez Arburola, Incorporated Private Accountant. Costa Rica.</p>
       <nav aria-label="Social media">
@@ -84,5 +89,9 @@
     </div>
   </div>
 </footer>
+<div class="comparar" role="group" aria-label="Compare colors">
+  <button type="button" data-elige="verde" style="--muestra:#0d2a21">Green</button>
+  <button type="button" data-elige="azul" style="--muestra:#1a5f9e">Blue</button>
+</div>
 </body>
 </html>

@@ -131,7 +131,9 @@ const es = {
       ['Cercanía', 'Explicaciones claras, para que usted decida con tranquilidad.'],
     ],
   },
+  comparar: { titulo: 'Comparar colores', verde: 'Verde', azul: 'Azul' },
   perfil: {
+    saludo: 'Saludar',
     alt: 'Eduardo Bermúdez Arburola, de traje azul y anteojos, en una oficina con biblioteca de madera',
     texto: 'Contador Privado Incorporado (CPI). Atiende la contabilidad, los impuestos y el cumplimiento de sociedades en Costa Rica.',
     formacion: 'Formación',
@@ -361,7 +363,9 @@ const en = {
       ['Closeness', 'Clear explanations, so you can decide with peace of mind.'],
     ],
   },
+  comparar: { titulo: 'Compare colors', verde: 'Green', azul: 'Blue' },
   perfil: {
+    saludo: 'Say hello',
     alt: 'Eduardo Bermúdez Arburola, in a blue suit and glasses, in an office with wooden bookshelves',
     texto: 'Incorporated Private Accountant (CPI). Handles accounting, taxes and corporate compliance in Costa Rica.',
     formacion: 'Education',

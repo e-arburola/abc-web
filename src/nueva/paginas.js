@@ -7,6 +7,9 @@ import { REDES } from '../redes.js';
 // Para publicarla como portada de abc.cr: BASE = '' e INDEXAR = true.
 export const BASE = '/demo';
 export const INDEXAR = false;
+// Muestra el selector verde/azul para elegir la propuesta. Al decidir: false y COLOR con la elegida.
+export const COMPARAR = true;
+export const COLOR = 'verde';
 
 const SITIO = 'https://abc.cr';
 const NOMBRE = 'Accounting Bytes & Consulting';
@@ -57,10 +60,10 @@ function cabeza(t, { titulo, descripcion, ruta, tipo = 'website', datos, extra =
     : '<meta name="robots" content="noindex, nofollow">';
   const letra = 'https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&amp;display=swap';
   return `<!DOCTYPE html>
-<html lang="${t.html}">
+<html lang="${t.html}" data-color="${COLOR}">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+${COMPARAR ? `<script src="${BASE}/js/comparar.js"></script>\n` : ''}<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(titulo)}</title>
 <meta name="description" content="${esc(descripcion)}">
 ${buscadores}
@@ -80,6 +83,7 @@ ${buscadores}
 <noscript><link rel="stylesheet" href="${letra}"></noscript>
 <link rel="stylesheet" href="${BASE}/css/estilos.css">
 ${datos ? `<script type="application/ld+json">${json(datos)}</script>\n` : ''}${extra}<script defer src="${BASE}/js/menu.js"></script>
+<script defer src="${BASE}/js/sorpresas.js"></script>
 </head>
 `;
 }
@@ -115,7 +119,10 @@ function cabecera(t, ruta, enInicio) {
 function pie(t) {
   return `<footer class="pie">
   <div class="marco">
-    <p class="pie-nombre">Accounting Bytes <br>&amp; Consulting</p>
+    <div class="pie-alto">
+      <p class="pie-nombre">Accounting <button class="bytes" type="button">Bytes</button> <br>&amp; Consulting</p>
+      <div class="pasarela" aria-hidden="true"></div>
+    </div>
     <div class="pie-fila">
       <p>${t.pie.texto}</p>
       <nav aria-label="${t.pie.redes}">
@@ -125,7 +132,11 @@ function pie(t) {
     </div>
   </div>
 </footer>
-`;
+${COMPARAR ? `<div class="comparar" role="group" aria-label="${t.comparar.titulo}">
+  <button type="button" data-elige="verde" style="--muestra:#0d2a21">${t.comparar.verde}</button>
+  <button type="button" data-elige="azul" style="--muestra:#1a5f9e">${t.comparar.azul}</button>
+</div>
+` : ''}`;
 }
 
 /* ---------- Secciones de la portada ---------- */
@@ -259,6 +270,7 @@ function secFormulario(t) {
           <p class="aviso-envio ancho" role="status"></p>
         </form>
       </div>
+      <div class="escritorio" aria-hidden="true"><div></div></div>
       <div class="columna-boletin">
         <h3>${b.titulo}</h3>
         <p>${b.texto}</p>
@@ -349,7 +361,7 @@ ${t.compromiso.valores.map(([v, d]) => `          <div><dt>${v}</dt><dd>${d}</dd
 
   <section id="perfil" class="papel" aria-labelledby="t-perfil">
     <div class="marco rejilla">
-      <figure data-entra><img src="/perfil.jpg" width="512" height="512" loading="lazy" alt="${esc(t.perfil.alt)}"></figure>
+      <figure data-entra><img src="/perfil.jpg" width="512" height="512" loading="lazy" alt="${esc(t.perfil.alt)}"><button class="saludo" type="button" aria-label="${t.perfil.saludo}"></button></figure>
       <div class="perfil-texto">
         <h2 id="t-perfil" data-entra>Eduardo Bermúdez Arburola</h2>
         <p class="entrada" data-entra>${t.perfil.texto}</p>

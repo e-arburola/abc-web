@@ -1,7 +1,8 @@
 <!DOCTYPE html>
-<html lang="es-CR">
+<html lang="es-CR" data-color="verde">
 <head>
 <meta charset="utf-8">
+<script src="/demo/js/comparar.js"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Accounting Bytes &amp; Consulting | CPI en Costa Rica</title>
 <meta name="description" content="Contabilidad NIIF, IVA, renta, Formulario D-270, retenciones y RTBF para pymes y personas en Costa Rica. Eduardo Bermúdez, Contador Privado Incorporado.">
@@ -30,6 +31,7 @@
 <script defer src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js"></script>
 <script type="module" src="/demo/js/movimiento.js"></script>
 <script defer src="/demo/js/menu.js"></script>
+<script defer src="/demo/js/sorpresas.js"></script>
 </head>
 <body>
 <canvas id="escena" aria-hidden="true"></canvas>
@@ -157,7 +159,7 @@
 
   <section id="perfil" class="papel" aria-labelledby="t-perfil">
     <div class="marco rejilla">
-      <figure data-entra><img src="/perfil.jpg" width="512" height="512" loading="lazy" alt="Eduardo Bermúdez Arburola, de traje azul y anteojos, en una oficina con biblioteca de madera"></figure>
+      <figure data-entra><img src="/perfil.jpg" width="512" height="512" loading="lazy" alt="Eduardo Bermúdez Arburola, de traje azul y anteojos, en una oficina con biblioteca de madera"><button class="saludo" type="button" aria-label="Saludar"></button></figure>
       <div class="perfil-texto">
         <h2 id="t-perfil" data-entra>Eduardo Bermúdez Arburola</h2>
         <p class="entrada" data-entra>Contador Privado Incorporado (CPI). Atiende la contabilidad, los impuestos y el cumplimiento de sociedades en Costa Rica.</p>
@@ -226,6 +228,7 @@
           <p class="aviso-envio ancho" role="status"></p>
         </form>
       </div>
+      <div class="escritorio" aria-hidden="true"><div></div></div>
       <div class="columna-boletin">
         <h3>Boletín informativo</h3>
         <p>Reciba cápsulas y avisos tributarios en su correo. Su dirección se agrega a la lista de distribución tributario@abc.cr.</p>
@@ -262,7 +265,10 @@
 
 <footer class="pie">
   <div class="marco">
-    <p class="pie-nombre">Accounting Bytes <br>&amp; Consulting</p>
+    <div class="pie-alto">
+      <p class="pie-nombre">Accounting <button class="bytes" type="button">Bytes</button> <br>&amp; Consulting</p>
+      <div class="pasarela" aria-hidden="true"></div>
+    </div>
     <div class="pie-fila">
       <p>Eduardo Bermúdez Arburola, Contador Privado Incorporado. Costa Rica.</p>
       <nav aria-label="Redes sociales">
@@ -274,6 +280,10 @@
     </div>
   </div>
 </footer>
+<div class="comparar" role="group" aria-label="Comparar colores">
+  <button type="button" data-elige="verde" style="--muestra:#0d2a21">Verde</button>
+  <button type="button" data-elige="azul" style="--muestra:#1a5f9e">Azul</button>
+</div>
 
 <script type="module" async src="/demo/js/orientador.js"></script>
 <script type="module" async src="/demo/js/formulario.js"></script>
