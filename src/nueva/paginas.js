@@ -310,8 +310,7 @@ function paginaInicio(t) {
     founder: { '@type': 'Person', name: 'Eduardo Bermúdez Arburola', jobTitle: 'Contador Privado Incorporado' },
   };
   const tres = 'https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js';
-  const extra = `<script type="importmap">{ "imports": { "three": "${tres}" } }</script>
-<link rel="modulepreload" href="${BASE}/js/escena.js">
+  const extra = `<link rel="modulepreload" href="${BASE}/js/escena.js">
 <link rel="modulepreload" href="${tres}">
 <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
 <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>

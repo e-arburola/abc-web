@@ -1,6 +1,8 @@
 // Escena 3D de abc.cr: miles de facturas que pasan de ola a libro, pilas y calma.
 // Uso: const e = crearEscena(canvas, { reducido, movil }); e.irA(0..3)
-import * as THREE from 'three';
+// Dirección completa y no un importmap: Cloudflare precarga este archivo antes de que el
+// navegador lea el importmap, y con la caché llena 'three' quedaba sin resolver.
+import * as THREE from 'https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js';
 
 // Colores que cambian con la propuesta. Los de luz están en lineal; `fondo` es el --fondo del CSS.
 const COLORES = {
@@ -818,6 +820,7 @@ export function crearEscena(canvas, { reducido = false, movil = false, color = '
       geo.dispose(); triangulo.dispose(); geoPiso.dispose();
       matHojas.dispose(); matCielo.dispose(); matPiso.dispose();
       atlas.dispose(); renderer.dispose();
+      renderer.forceContextLoss(); // libera la memoria gráfica ya, sin esperar al navegador
     },
   };
 }
