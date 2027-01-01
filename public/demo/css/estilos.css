@@ -430,13 +430,14 @@ h1 { width: fit-content; font-size: var(--t-portada); line-height: .96; letter-s
 .bytes { margin: 0; padding: 0; border: 0; background: none; color: inherit; font: inherit; letter-spacing: inherit; cursor: pointer; }
 .bytes:hover { color: var(--medio); }
 .pasarela { flex: 1; align-self: stretch; position: relative; container-type: inline-size; margin-right: calc(var(--margen) * -1); overflow-x: clip; }
-.dino-pixel { position: absolute; left: 0; bottom: -12px; width: clamp(104px, 10vw, 148px); animation: cruzar 7.5s linear both; }
-.dino-pixel .cuerpo { clip-path: polygon(0 0, 100% 0, 100% 100%, 72.4% 100%, 69.5% 73.2%, 58.2% 73.2%, 58.2% 79.5%, 45.8% 79.5%, 45.8% 73.2%, 25.6% 73.2%, 25.6% 100%, 0 100%); animation: bamboleo .5s steps(2, jump-none) infinite alternate; }
-.dino-pixel .pierna-a { clip-path: inset(68% 53.5% 0 25.4%); animation: paso .5s steps(1) infinite; }
-.dino-pixel .pierna-b { clip-path: inset(68% 27.6% 0 55.5%); animation: paso .5s steps(1) -.25s infinite; }
+.camina { position: absolute; left: 0; bottom: -12px; width: clamp(112px, 11vw, 164px); animation: cruzar 7.5s linear both; }
+/* Tres capas de la misma imagen: las piernas se levantan por detrás del saco */
+.camina .cuerpo { clip-path: polygon(0 0, 100% 0, 100% 100%, 68.5% 100%, 68.5% 77.4%, 53.7% 77.4%, 53.7% 82%, 46.3% 82%, 46.3% 78.2%, 41% 78.2%, 30.3% 76.2%, 30.3% 100%, 0 100%); animation: bamboleo .28s ease-in-out infinite alternate; }
+.camina .pierna-a { clip-path: inset(70% 53.5% 0 30.4%); animation: paso .56s ease-in-out infinite; }
+.camina .pierna-b { clip-path: inset(70% 31.5% 0 53.8%); animation: paso .56s ease-in-out -.28s infinite; }
 @keyframes cruzar { from { translate: -105% 0; } to { translate: 100cqw 0; } }
-@keyframes bamboleo { to { translate: 0 -1.6%; } }
-@keyframes paso { 0% { translate: 1.5% -4%; } 50% { translate: 0 0; } }
+@keyframes bamboleo { to { translate: 0 -1.2%; } }
+@keyframes paso { 0%, 50%, 100% { translate: 0 0; } 25% { translate: 0 -3.6%; } }
 
 /* 2. Perfil: al tocar la foto, se asoma y saluda */
 #perfil figure { overflow: hidden; }
@@ -486,10 +487,10 @@ h1 { width: fit-content; font-size: var(--t-portada); line-height: .96; letter-s
 .comparar :focus-visible { outline-color: #111; outline-offset: 0; }
 
 @media (prefers-reduced-motion: reduce) {
-  .dino-pixel { translate: 0 0; animation: none; }
+  .camina { translate: 0 0; animation: none; }
   #perfil .dino-verde { animation: none; }
   .dino i { animation: none; opacity: 0; }
-  .dino-pixel img { animation: none; }
+  .camina img { animation: none; }
 }
 .pie:has(+ .comparar) { padding-bottom: 88px; }
 [data-color="azul"] #contacto .franja :focus-visible { outline-color: var(--tinta); }

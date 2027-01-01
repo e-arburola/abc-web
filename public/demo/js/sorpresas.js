@@ -4,9 +4,9 @@
   const IMG = new URL('../img/', document.currentScript.src).href;
   const calma = matchMedia('(prefers-reduced-motion: reduce)');
 
-  async function crear(nombre, capas, adornos = '') {
+  async function crear(nombre, capas, adornos = '', clase = '') {
     const dino = document.createElement('div');
-    dino.className = `dino dino-${nombre}`;
+    dino.className = `dino dino-${nombre} ${clase}`;
     dino.setAttribute('aria-hidden', 'true');
     dino.innerHTML = capas.map((c) => `<img class="${c}" src="${IMG}dino-${nombre}.webp" alt="">`).join('') + adornos;
     await dino.querySelector('img').decode(); // que no entre a medio cargar
@@ -14,13 +14,13 @@
   }
 
   // Muestra un personaje una vez; con movimiento reducido, aparece quieto unos segundos.
-  function alTocar(boton, lugar, nombre, capas, adornos) {
+  function alTocar(boton, lugar, nombre, capas, adornos, clase) {
     let ocupado = false;
     boton?.addEventListener('click', async () => {
       if (ocupado) return;
       ocupado = true;
       try {
-        const dino = await crear(nombre, capas, adornos);
+        const dino = await crear(nombre, capas, adornos, clase);
         lugar.append(dino);
         await (calma.matches
           ? new Promise((listo) => setTimeout(listo, 4000))
@@ -31,7 +31,7 @@
     });
   }
 
-  alTocar(document.querySelector('.bytes'), document.querySelector('.pasarela'), 'pixel', ['pierna-a', 'pierna-b', 'cuerpo']);
+  alTocar(document.querySelector('.bytes'), document.querySelector('.pasarela'), 'verde', ['pierna-a', 'pierna-b', 'cuerpo'], '<i></i><i></i>', 'camina');
   alTocar(document.querySelector('.saludo'), document.querySelector('#perfil figure'), 'verde', ['cuerpo'], '<i></i><i></i>');
 
   const formulario = document.getElementById('form-contacto');
