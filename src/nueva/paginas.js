@@ -8,8 +8,8 @@ import { REDES } from '../redes.js';
 export const BASE = '/demo';
 export const INDEXAR = false;
 // Muestra el selector verde/azul para elegir la propuesta. Al decidir: false y COLOR con la elegida.
-export const COMPARAR = true;
-export const COLOR = 'verde';
+export const COMPARAR = false;
+export const COLOR = 'azul';
 
 const SITIO = 'https://abc.cr';
 const NOMBRE = 'Accounting Bytes & Consulting';
@@ -74,7 +74,7 @@ ${buscadores}
 <meta property="og:url" content="${url}">
 <meta property="og:locale" content="${t.og}">
 <meta name="twitter:card" content="summary">
-<meta name="theme-color" content="#0d2a21">
+<meta name="theme-color" content="#0b2747">
 <link rel="icon" href="/favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
