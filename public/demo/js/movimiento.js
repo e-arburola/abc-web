@@ -47,8 +47,10 @@ function medir() {
     }
     const anterior = tramos[i - 1];
     if (tramo.fijo) {
-      agregar(tramo.top, anterior.etapa);
-      agregar(tramo.bottom - tramo.fijo.offsetHeight, tramo.etapa);
+      // Un respiro al llegar y otro al final, para ver completas las dos figuras.
+      const recorrido = tramo.bottom - tramo.fijo.offsetHeight - tramo.top;
+      agregar(tramo.top + recorrido * 0.06, anterior.etapa);
+      agregar(tramo.top + recorrido * 0.86, tramo.etapa);
     } else {
       const salto = tramo.etapa - anterior.etapa;
       agregar(anterior.bottom, anterior.etapa);
