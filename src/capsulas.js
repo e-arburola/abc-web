@@ -3,6 +3,45 @@
 
 export const BLOG_POSTS = [
   {
+    id: '010127-impuesto-personas-juridicas-2027',
+    date: { es: '1 de enero de 2027', en: 'January 1, 2027' },
+    readTime: { es: '4 min de lectura', en: '4 min read' },
+    title: {
+      es: 'Impuesto a las personas jurídicas 2027: exoneración, plazo y consecuencias de no pagar',
+      en: 'Legal Entities Tax 2027: Exemption, Deadline, and Consequences of Non-Payment',
+    },
+    summary: {
+      es: 'Si su sociedad está inscrita en el MEIC como micro o pequeña empresa, no paga este impuesto. Si no paga a tiempo, las consecuencias van desde multas hasta bloqueos en el Registro Nacional y con los notarios.',
+      en: 'If your company is registered with the MEIC as a micro or small business, it does not pay this tax. If it does not pay on time, the consequences range from penalties to blocks at the National Registry and with notaries.',
+    },
+    content: {
+      es: [
+        '1. El impuesto lo pagan las sociedades mercantiles, las sucursales de sociedades extranjeras y las empresas individuales de responsabilidad limitada inscritas. La Ley 9428 lo establece en su artículo 1.',
+        '2. Exoneración: si la sociedad está inscrita en el MEIC como micro o pequeña empresa, no paga este impuesto (artículo 16 de la Ley 9428). Lo mismo aplica a los pequeños y medianos productores agropecuarios inscritos en el MAG.',
+        '3. Plazo de pago: el pago sin recargo vence el 1 de febrero de 2027. Esta fecha es el siguiente día hábil después del 31 de enero, que cae domingo.',
+        '4. Intereses y multa por morosidad: el atraso genera intereses y una multa de 1% por cada mes o fracción de mes, sin superar el 20% del impuesto no pagado. Esta sanción no tiene reducción y se calcula sobre el monto no pagado a tiempo.',
+        '5. Registro Nacional: mientras la sociedad esté morosa, no se emiten certificaciones de personería jurídica ni certificaciones literales, y no se inscribe ningún documento a su favor, como poderes, cambios de junta directiva, traspasos o reformas (artículo 5 de la Ley 9428).',
+        '6. Notarios: si emiten certificaciones a una sociedad morosa, deben hacer constar esa condición en el documento (artículo 5 de la Ley 9428).',
+        '7. Contratación pública: la sociedad morosa no puede contratar con el Estado ni con ninguna institución pública (artículo 5 de la Ley 9428).',
+        '8. Responsabilidad de los representantes legales: son solidariamente responsables por el no pago del impuesto (artículo 4 de la Ley 9428).',
+        '9. Disolución: el no pago durante tres períodos consecutivos es causal de disolución de la sociedad (artículo 7 de la Ley 9428).',
+        'Fuentes oficiales: Ministerio de Hacienda, Beneficios para micro y pequeñas empresas: https://www.hacienda.go.cr/docs/BeneficiosPymes3.pdf | Ministerio de Hacienda, Infracciones y sanciones administrativas más relevantes 2026: https://www.hacienda.go.cr/docs/InfraccionesYSancionesAdministrativasMasRelevantes.pdf',
+      ],
+      en: [
+        '1. The tax is paid by commercial companies, branches of foreign companies, and registered limited liability sole proprietorships. Law 9428 establishes it in its Article 1.',
+        '2. Exemption: if the company is registered with the MEIC as a micro or small business, it does not pay this tax (Article 16 of Law 9428). The same applies to small and medium agricultural producers registered with the MAG.',
+        '3. Payment deadline: payment without surcharge is due February 1, 2027. This is the next business day after January 31, which falls on a Sunday.',
+        '4. Interest and late-payment penalty: late payment generates interest and a penalty of 1% per month or fraction of a month, capped at 20% of the unpaid tax. This penalty has no reduction and is calculated on the amount not paid on time.',
+        '5. National Registry: while the company is delinquent, no certificates of legal personality or literal company certificates are issued, and no document in its favor is registered, such as powers of attorney, board changes, transfers, or amendments (Article 5 of Law 9428).',
+        '6. Notaries: if they issue certificates to a delinquent company, they must record that status in the document (Article 5 of Law 9428).',
+        '7. Public procurement: a delinquent company cannot contract with the State or any public institution (Article 5 of Law 9428).',
+        '8. Legal representatives: they are jointly liable for non-payment of the tax (Article 4 of Law 9428).',
+        '9. Dissolution: failure to pay for three consecutive periods is grounds for dissolving the company (Article 7 of Law 9428).',
+        'Official sources: Ministry of Finance, Benefits for micro and small businesses: https://www.hacienda.go.cr/docs/BeneficiosPymes3.pdf | Ministry of Finance, Administrative infractions and sanctions, most relevant 2026: https://www.hacienda.go.cr/docs/InfraccionesYSancionesAdministrativasMasRelevantes.pdf',
+      ],
+    },
+  },
+  {
     id: '071226-buzon-hacendario-notificaciones',
     date: { es: '7 de diciembre de 2026', en: 'December 7, 2026' },
     readTime: { es: '4 min de lectura', en: '4 min read' },
