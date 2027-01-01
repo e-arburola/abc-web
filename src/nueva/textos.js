@@ -34,7 +34,7 @@ const es = {
   mensajeWhatsApp: 'Hola, le escribo desde la página de ABC. Quisiera consultar sobre un servicio contable.',
   inicio: {
     linea1: 'Papeles sueltos,', linea2: 'cuentas claras',
-    texto: 'Accounting Bytes & Consulting (ABC) es la firma contable de Eduardo Bermúdez Arburola, Contador Privado Incorporado, en Costa Rica. Lleva la contabilidad y las declaraciones de pymes, sociedades y personas.',
+    texto: 'Accounting Bytes & Consulting (ABC) es la firma contable de Eduardo Bermúdez Arburola, Contador Privado Incorporado, en Costa Rica. Gestiona la contabilidad y las declaraciones de pymes, sociedades y personas.',
     servicios: 'Ver los servicios',
   },
   orden: {
@@ -126,7 +126,7 @@ const es = {
     titulo: 'Un lugar para cada cuenta',
     texto: 'Cada registro, conciliación y declaración responde a un proceso ordenado y verificable.',
     valores: [
-      ['Criterio técnico', 'La contabilidad se lleva bajo normativa NIIF.'],
+      ['Criterio técnico', 'La contabilidad se gestiona bajo normativa NIIF.'],
       ['Confidencialidad', 'La información de su actividad se maneja con reserva.'],
       ['Cercanía', 'Explicaciones claras, para que usted decida con tranquilidad.'],
     ],
@@ -267,7 +267,7 @@ const en = {
   mensajeWhatsApp: 'Hello, I am writing from the ABC website. I would like to ask about an accounting service.',
   inicio: {
     linea1: 'Loose papers,', linea2: 'clear accounts',
-    texto: 'Accounting Bytes & Consulting (ABC) is the accounting practice of Eduardo Bermúdez Arburola, Incorporated Private Accountant, in Costa Rica. It handles bookkeeping and tax filings for SMEs, companies and individuals.',
+    texto: 'Accounting Bytes & Consulting (ABC) is the accounting practice of Eduardo Bermúdez Arburola, Incorporated Private Accountant, in Costa Rica. It manages bookkeeping and tax filings for SMEs, companies and individuals.',
     servicios: 'See the services',
   },
   orden: {
@@ -358,7 +358,7 @@ const en = {
     titulo: 'A place for every account',
     texto: 'Every record, reconciliation and filing follows an orderly and verifiable process.',
     valores: [
-      ['Technical judgment', 'Accounting is kept under IFRS.'],
+      ['Technical judgment', 'Accounting is managed under IFRS.'],
       ['Confidentiality', 'Information about your activity is handled with discretion.'],
       ['Closeness', 'Clear explanations, so you can decide with peace of mind.'],
     ],
