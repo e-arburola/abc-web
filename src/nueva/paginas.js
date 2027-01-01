@@ -8,7 +8,7 @@ import { REDES } from '../redes.js';
 export const BASE = '/demo';
 export const INDEXAR = false;
 // Muestra el selector verde/azul para elegir la propuesta. Al decidir: false y COLOR con la elegida.
-export const COMPARAR = true;
+export const COMPARAR = false;
 export const COLOR = 'verde';
 
 const SITIO = 'https://abc.cr';
